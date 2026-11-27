@@ -36,7 +36,6 @@ SearchOPD 在 verl 原生训练流程上实现带检索工具的 on-policy disti
 bash examples/opd_search/run_formal_7gpu.sh
 ```
 
-该入口默认目标为 420 步。下述已完成实验按用户要求，在第 350 步 checkpoint 完整验证后结束；不要将 350 步结果理解为已经跑完 420 步。
 
 ## 如何运行
 
@@ -147,4 +146,4 @@ python -m unittest discover -s tests/experimental/opd_search -p 'test_*.py' -v
 
 ## 许可证与实现记录
 
-保留上游 Apache-2.0 许可证及源文件版权声明。实现过程使用了 AI 辅助；算法细节、实现范围和限制记录在上述文档中。
+保留上游 Apache-2.0 许可证及源文件版权声明。
