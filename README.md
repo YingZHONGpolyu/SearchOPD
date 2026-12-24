@@ -132,7 +132,7 @@ Teacher 为 Qwen2.5-7B-Instruct，student 为 Qwen2.5-3B Base；训练问题 bat
 | MuSiQue | 12.58% |
 | Bamboogle | 33.60% |
 
-评测采用本项目的标准化答案严格匹配规则，不含 supporting-facts 评分；表格不宣称为各数据集官方完整评测或公平的外部模型对照。checkpoint 和原始生成数据不包含在代码仓库中。
+评测采用本项目的标准化答案严格匹配规则，不含 supporting-facts 评分；
 
 ## 测试
 
